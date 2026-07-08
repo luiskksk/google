@@ -1,0 +1,167 @@
+/* Configurações Gerais */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box; /* Garante que padding não quebre as larguras calculadas */
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: rgb(32, 32, 32);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Faz o corpo ocupar toda a altura da tela */
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline ; /* Efeito padrão do Google ao passar o mouse */
+}
+
+/* Cabeçalho */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    padding: 10px 24px;
+}
+
+.apps {
+    width: 24px;
+    height: 24px;
+    fill: rgb(95, 99, 104);
+    cursor: pointer;
+}
+
+.botao-login {
+    font-weight: 500;
+    background-color: #1a73e8; /* Azul real do botão do Google */
+    color: #ffffff;
+    padding: 9px 23px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.botao-login:hover {
+    background-color: #d626d6;
+    text-decoration: none;
+}
+
+/* Conteúdo Principal (Centralizado na tela) */
+main {
+    flex: 1; /* Ocupa o espaço restante da tela, empurrando o footer para baixo */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    height: 100%;
+}
+
+.logo-google {
+    height: 92px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+/* Barra de Pesquisa */
+.caixa-input {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    max-width: 584px; /* Responsivo: não quebra em telas menores */
+    padding: 10px 14px;
+    border: 1px solid #dfe1e5;
+    border-radius: 100px;
+    background-color: #ffffff;
+}
+
+.caixa-input:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    border-color: rgba(223,225,229,0);
+}
+
+.input-pesquisa {
+    flex: 1;
+    height: 22px;
+    border: none;
+    outline: none; /* Remove a linha preta ao clicar para digitar */
+}
+
+.caixa-icones {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icone-input {
+    width: 20px;
+    min-width: 20px;
+    fill: #9aa0a6;
+}
+
+.icone-teclado {
+    width: 19px;
+}
+
+.icone-colorido {
+    width: 24px;
+}
+
+.caixa-botoes {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.botao {
+    padding: 10px 16px;
+    font-family: Arial, sans-serif;
+    border-radius: 4px;
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    cursor: pointer;
+}
+
+.botao:hover {
+    border: 1px solid #dadce0;
+    color: #202124;
+}
+
+footer {
+    background-color: #f2f2f2;
+    width: 100%;
+}
+
+.caixa-rodape {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    gap: 15px;
+}
+
+.caixa-rodape--borda {
+    border-bottom: 1px solid #dadce0;
+    justify-content: flex-start;
+}
+
+.caixa-rodape--borda p {
+    color: rgba(0,0,0,0.54);
+}
+
+.caixa-links {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.caixa-links a, .caixa-links p {
+    color: #70757a;
+    cursor: pointer;
+}
